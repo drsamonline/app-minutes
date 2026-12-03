@@ -1,5 +1,11 @@
 # Minutes
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-minutes — Decisions and actions separated as you type, so the follow-up list exists before the meeting ends." width="100%">
+</p>
+<!-- visual:end -->
+
 Decisions and actions, separated as you type — **so the follow-up list exists before the meeting ends.**
 
 - **Demo (the app itself):** https://drsamonline.github.io/app-minutes/play/index.html
