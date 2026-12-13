@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-minutes — Decisions and actions separated as you type, so the follow-up list exists before the meeting ends." width="100%">
+  <img src="assets/readme/card.svg" alt="app-minutes: Decisions and actions separated as you type, so the follow-up list exists before the meeting ends." width="100%">
 </p>
 <!-- visual:end -->
 
