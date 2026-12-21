@@ -87,6 +87,12 @@ node tests/ui-tests.js        # the page in jsdom — 27 assertions (needs the d
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+111 passed, 0 failed
+```
+
 Mutation-tested six ways on 25/11/2026, each red: an unowned action handed to "Priya" (9 failures
 after the fixture was guarded), a line landing in both lists (5), attendees guessed from owners (4),
 the export dropping the UNOWNED marker (3), silence producing invented minutes (1), a corrupt file
